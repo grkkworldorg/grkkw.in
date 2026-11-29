@@ -1,58 +1,86 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book a workshop · ILP</title><meta name="description" content="Book an ILP workshop, placement-readiness training or internships for your college."><link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"></head><body>
-<header><div class="wrap nav"><a class="logo" href="index.html"><img class="mk" src="img/logo.png" alt="" width="44" height="44"><span>Rajeev Kumar's Knowledge World<small>ILP · Gati Academy</small></span></a>
-<button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
-<nav class="links"><a href="index.html">Home</a><a href="ilp.html">ILP</a><a href="gati.html">Gati Academy</a><a href="about.html">About</a><a class="btn" href="colleges.html">Book a workshop</a></nav></div></header>
-<section class="hero"><div class="wrap"><div class="eyebrow">For colleges</div>
-<h1>Book a workshop for your students</h1>
-<p>Tell us about your college and what you need. We'll reply by email with a plan and dates.</p></div></section>
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a pilot or free mock test · Holpen Academy</title>
+<meta name="description" content="TPOs and principals: request a free NQT-pattern diagnostic mock test or a paid pilot programme for one branch.">
+<link rel="canonical" href="https://grkkw.in/colleges.html">
+<meta name="theme-color" content="#0F1B3D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Holpen Academy">
+<meta property="og:title" content="Request a pilot or free mock test · Holpen Academy">
+<meta property="og:description" content="TPOs and principals: request a free NQT-pattern diagnostic mock test or a paid pilot programme for one branch.">
+<meta property="og:url" content="https://grkkw.in/colleges.html">
+<meta property="og:image" content="https://grkkw.in/img/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="/" aria-label="Holpen Academy home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0F1B3D"/><rect x="17" y="15" width="8" height="34" fill="#fff"/><rect x="39" y="15" width="8" height="34" fill="#fff"/><rect x="17" y="30" width="30" height="8" fill="#F5A524"/></svg><span><b>Holpen Academy</b><small>Training &amp; placement</small></span></a>
+<button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+<nav class="links" id="nav" aria-label="Main">
+<a href="/#programmes">Programmes</a><a href="/#colleges">For colleges</a><a href="/#pilot">Pilot</a><a href="/#contact">Contact</a>
+<a class="btn navy" href="https://qualifier.grkkw.in/" rel="noopener">Student portal</a>
+</nav></div></header>
+<main id="main">
 
-<section class="blk"><div class="wrap grid g2" style="align-items:start">
+<section class="hero sub"><div class="wrap">
+<span class="eyebrow">For TPOs &amp; principals</span>
+<h1>Request a pilot or a free mock test</h1>
+<p class="lead">Tell us about your college. We reply by email or phone with a plan and dates.</p>
+</div></section>
+<section class="blk"><div class="wrap split" style="align-items:start">
 <div class="card">
-<form id="bf" onsubmit="return false">
-<div class="q"><label class="t" for="college">College name <span class="req">*</span></label><input type="text" id="college" maxlength="150"></div>
-<div class="q"><label class="t" for="city">City / town <span class="req">*</span></label><input type="text" id="city" maxlength="80"></div>
-<div class="q"><label class="t" for="contact">Your name <span class="req">*</span></label><input type="text" id="contact" maxlength="100"></div>
+<form id="rf" novalidate>
+<div class="q"><label class="t" for="college">College name <span class="req">*</span></label><input type="text" id="college" maxlength="150" autocomplete="organization" required></div>
+<div class="q"><label class="t" for="city">City / town <span class="req">*</span></label><input type="text" id="city" maxlength="80" required></div>
+<div class="q"><label class="t" for="contact">Your name <span class="req">*</span></label><input type="text" id="contact" maxlength="100" autocomplete="name" required></div>
 <div class="q"><label class="t" for="role">Your role</label><select id="role"><option value="">Choose…</option><option>Training &amp; Placement Officer</option><option>Principal</option><option>Head of Department</option><option>Faculty</option><option>Other</option></select></div>
-<div class="q"><label class="t" for="email">Official email <span class="req">*</span></label><input type="email" id="email" maxlength="120"></div>
-<div class="q"><label class="t" for="phone">Phone <span style="color:var(--soft);font-weight:400">(optional)</span></label><input type="tel" id="phone" maxlength="20"></div>
-<div class="q"><label class="t" id="need-label">What do you need? <span class="req">*</span></label><div id="need" role="group" aria-labelledby="need-label"></div></div>
-<div class="q"><label class="t" for="students">Number of students (approx.)</label><input type="number" id="students" min="1" max="5000"></div>
-<div class="q"><label class="t" for="branches">Branches / year</label><input type="text" id="branches" maxlength="150" placeholder="e.g. CSE, IT – 3rd year"></div>
+<div class="q"><label class="t" for="email">Official email <span class="req">*</span></label><input type="email" id="email" maxlength="120" autocomplete="email" required></div>
+<div class="q"><label class="t" for="phone">Phone / WhatsApp <span class="hint">(optional)</span></label><input type="tel" id="phone" maxlength="20" autocomplete="tel" inputmode="tel"></div>
+<fieldset class="q" style="border:0;padding:0;margin:0 0 16px"><legend class="t" style="font-weight:600;margin-bottom:6px">What do you need? <span class="req">*</span></legend><label class="opt"><input type="checkbox" name="need" value="Free diagnostic mock test (NQT pattern) with readiness report"><span>Free diagnostic mock test (NQT pattern) with readiness report</span></label><label class="opt"><input type="checkbox" name="need" value="Pilot programme for one branch or section"><span>Pilot programme for one branch or section</span></label><label class="opt"><input type="checkbox" name="need" value="8-week training-cum-internship (JNTU R23)"><span>8-week training-cum-internship (JNTU R23)</span></label><label class="opt"><input type="checkbox" name="need" value="NQT &amp; aptitude batch"><span>NQT &amp; aptitude batch</span></label><label class="opt"><input type="checkbox" name="need" value="Final-year project guidance"><span>Final-year project guidance</span></label><label class="opt"><input type="checkbox" name="need" value="Workshop, hackathon or coding contest"><span>Workshop, hackathon or coding contest</span></label><label class="opt"><input type="checkbox" name="need" value="Mock interviews &amp; soft skills"><span>Mock interviews &amp; soft skills</span></label></fieldset>
+<div class="q"><label class="t" for="students">Number of students <span class="hint">(approx.)</span></label><input type="number" id="students" min="1" max="5000" inputmode="numeric"></div>
+<div class="q"><label class="t" for="branches">Branches / year</label><input type="text" id="branches" maxlength="150" placeholder="e.g. CSE, ECE – 3rd year"></div>
 <div class="q"><label class="t" for="month">Preferred month</label><input type="text" id="month" maxlength="60" placeholder="e.g. January 2027"></div>
 <div class="q"><label class="t" for="message">Anything else?</label><textarea id="message" maxlength="1500"></textarea></div>
-<input type="text" id="website" style="display:none" tabindex="-1" autocomplete="off">
-<div id="err" class="err"></div><button class="btn dark" id="send">Send request</button>
+<div class="hp" aria-hidden="true"><label for="website">Leave empty</label><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+<label class="opt consent"><input type="checkbox" id="consent"><span>I agree that Holpen Academy may store these details to respond to this request, as described in the <a href="/privacy.html">privacy notice</a>.</span></label>
+<div id="err" class="err" role="alert"></div>
+<button class="btn navy" id="send" type="submit">Send request</button>
 </form>
-<div id="done" class="ok hide">✅ Thank you! Your request has reached us. We'll reply to your email soon.</div>
+<div id="done" class="ok hide" tabindex="-1" role="status">Thank you. Your request has reached us, and we'll reply to your email soon.</div>
 </div>
 <div>
-<div class="card top" style="margin-bottom:18px"><h3>What happens next</h3><p>1. We read your request and reply by email.<br>2. A short call to understand your students and labs.<br>3. A clear plan, topics and dates for your college.</p></div>
-<div class="card amber" style="margin-bottom:18px"><h3>What we need from the college</h3><p>Computer lab(s) with internet, a projector, and one faculty coordinator. We share a laptop setup guide in advance.</p></div>
-<div class="card navy"><h3>Prefer email?</h3><p>Write to <a href="mailto:training@grkkw.in">training@grkkw.in</a></p></div>
+<div class="card" style="margin-bottom:16px"><h3>What happens next</h3><ul class="tick"><li>We reply by email, usually with a few questions.</li><li>A short call to understand your students, labs and calendar.</li><li>The free mock test, then a readiness report: how many students are ready, and what the rest need.</li><li>A pilot proposal based on the report.</li></ul></div>
+<div class="card dark" style="margin-bottom:16px"><h3>Prefer to talk?</h3><p>Email <a style="color:#fff" href="mailto:training@holpen.in">training@holpen.in</a><br>Call <a style="color:#fff" href="tel:+918096738352">+91 80967 38352</a><br><a style="color:var(--amber)" href="https://wa.me/918096738352?text=Hello%20Holpen%20Academy%2C%20I%27d%20like%20to%20know%20more%20about%20your%20programmes%20for%20our%20college." rel="noopener">Message us on WhatsApp →</a></p></div>
+<div class="card"><h3>Your data</h3><p>We use these details only to reply to your request. We never sell or share them for marketing. <a href="/privacy.html">Privacy notice</a>.</p></div>
 </div>
 </div></section>
-<script>
-var API="https://script.google.com/macros/s/AKfycbymDI50T5zCIYdEtwbAW3oaHLtmL-b_WIbdEqTvm_QH1tvbTLLxRcUaMxkLCcBXbFy1/exec";
-["3-day hands-on workshop","Placement-readiness training (aptitude, communication, interviews)","Career guidance session","Internships for students"].forEach(function(v){var l=document.createElement("label");l.className="opt";l.innerHTML='<input type="checkbox" name="need" value="'+v+'">'+v;document.getElementById("need").appendChild(l)});
-function $(i){return document.getElementById(i)}
-$("send").onclick=function(){var b=this;$("err").textContent="";
- var need=[].slice.call(document.querySelectorAll("input[name=need]:checked")).map(function(i){return i.value});
- var p={college:$("college").value.trim(),city:$("city").value.trim(),contact:$("contact").value.trim(),role:$("role").value,email:$("email").value.trim(),phone:$("phone").value.trim(),need:need,students:$("students").value,branches:$("branches").value.trim(),month:$("month").value.trim(),message:$("message").value.trim(),website:$("website").value};
- var e=[];if(!p.college)e.push("College name");if(!p.city)e.push("City");if(!p.contact)e.push("Your name");if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(p.email))e.push("a valid email");if(!need.length)e.push("what you need");
- if(e.length){$("err").textContent="Please fill: "+e.join(", ");return}
- b.disabled=true;b.textContent="Sending…";
- fetch(API,{method:"POST",body:JSON.stringify({action:"booking",p:p}),headers:{"Content-Type":"text/plain;charset=utf-8"},credentials:"omit",redirect:"follow"})
- .then(function(x){return x.json()}).then(function(j){if(j.err)throw new Error(j.err);$("bf").className="hide";$("done").className="ok"})
- .catch(function(err){$("err").textContent=(err&&err.message&&err.message.indexOf("fetch")<0)?err.message:"Network problem. Please try again, or email training@grkkw.in.";})
- .finally(function(){b.disabled=false;b.textContent="Send request"})};
-</script>
-
-<footer><div class="wrap"><div class="fgrid">
-<div><h4>Rajeev Kumar's Knowledge World</h4><p>Practical, hands-on training that gets students ready for real work and real exams. Based in Tiruvuru, Andhra Pradesh.</p>
-<p>📧 <a href="mailto:training@grkkw.in">training@grkkw.in</a></p></div>
-<div><h4>Programs</h4><p><a href="ilp.html">ILP: industry readiness</a><br><a href="ilp.html#internships">Internships</a><br><a href="gati.html">Gati Academy</a></p></div>
-<div><h4>For colleges</h4><p><a href="colleges.html">Book a workshop</a><br><a href="ilp.html#workshop">How a workshop runs</a><br><a href="about.html">About us</a></p></div>
-</div><div class="legal">© 2026 Rajeev Kumar's Knowledge World (MSME registered). ILP – Initial Learning Program, in collaboration with Holpen Enterprises Private Limited.</div></div></footer>
-</body></html>
+</main>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><h4>Holpen Academy</h4>
+<p>The training &amp; placement division of Holpen Enterprises Private Limited. Industry internships, placement training and project guidance for engineering colleges in Andhra Pradesh, delivered as the ILP (Initial Learning Program).</p>
+<p><a href="mailto:training@holpen.in">training@holpen.in</a><br><a href="tel:+918096738352">+91 80967 38352</a> · <a href="https://wa.me/918096738352?text=Hello%20Holpen%20Academy%2C%20I%27d%20like%20to%20know%20more%20about%20your%20programmes%20for%20our%20college." rel="noopener">WhatsApp</a><br>Vijayawada, Andhra Pradesh</p></div>
+<div><h4>Programmes</h4><p><a href="/ilp.html#internships">8-week internships</a><br><a href="/ilp.html#nqt">NQT &amp; aptitude</a><br><a href="/ilp.html#projects">Final-year projects</a><br><a href="/ilp.html#workshops">Workshops</a></p></div>
+<div><h4>For colleges</h4><p><a href="/colleges.html?need=mock">Book a free mock test</a><br><a href="/colleges.html?need=pilot">Request a pilot</a><br><a href="/#receive">What colleges receive</a><br><a href="/about.html">About us</a></p></div>
+<div><h4>Students</h4><p><a href="https://qualifier.grkkw.in/" rel="noopener">Student portal</a><br><a href="/verify.html">Verify a certificate</a><br><a href="/privacy.html">Privacy notice</a></p></div>
+</div>
+<div class="legal">
+<p>© <span id="yr">2026</span> Holpen Enterprises Private Limited. Holpen Academy and ILP are training programmes of Holpen Enterprises Private Limited (<a href="https://holpen.in" rel="noopener">holpen.in</a>).</p>
+<p>Holpen Academy is not affiliated with Tata Consultancy Services. TCS NQT is a trademark of its owner. Microsoft is a trademark of Microsoft Corporation.</p>
+</div></div></footer>
+<a class="wa" href="https://wa.me/918096738352?text=Hello%20Holpen%20Academy%2C%20I%27d%20like%20to%20know%20more%20about%20your%20programmes%20for%20our%20college." rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp us</span></a>
+<script src="/main.js" defer></script>
+</body>
+</html>
