@@ -6,13 +6,13 @@
   // Google Apps Script web app that writes form requests to the Google Sheet
   // (same endpoint the old booking form used; action "booking").
   var FORM_API = "https://script.google.com/macros/s/AKfycbymDI50T5zCIYdEtwbAW3oaHLtmL-b_WIbdEqTvm_QH1tvbTLLxRcUaMxkLCcBXbFy1/exec";
-  // Certificate verification API (PlaceReady). Leave empty until it exists.
+  // Certificate verification API (placement portal). Leave empty until it exists.
   // Expected: GET VERIFY_API + "?id=CERT-ID" -> JSON
   //   { "valid": true, "id": "...", "name": "...", "programme": "...",
   //     "college": "...", "period": "...", "issued": "YYYY-MM-DD" }
   //   or { "valid": false }
   var VERIFY_API = "";
-  var EMAIL = "training@holpen.in";
+  var EMAIL = "training@grkkw.in";
   /* ------------------------------------------------------------------ */
 
   function $(id) { return document.getElementById(id); }
