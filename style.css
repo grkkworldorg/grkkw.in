@@ -208,3 +208,10 @@ footer .legal p{margin:.3em 0}
 .hero-collage figcaption a{color:#C9D0E2}
 .hero-note{margin:14px 0 0;font-size:.95rem;color:#C9D0E2;max-width:56ch}
 .hero-note b{color:#fff;font-weight:600}
+
+/* cookie choice */
+.cookies{position:fixed;left:16px;right:16px;bottom:16px;z-index:40;max-width:440px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:0 10px 40px rgba(15,27,61,.25);font-size:.93rem}
+.cookies p{margin:0 0 12px}
+.cookies div{display:flex;gap:10px}
+.cookies .btn{flex:1;min-height:44px;padding:8px 16px}
+.cookie-set{background:none;border:0;padding:0;font:inherit;color:#E3E8F4;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
