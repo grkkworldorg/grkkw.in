@@ -10,7 +10,7 @@ Marketing site for **Holpen Academy** (training & placement division of Holpen E
 | `/colleges.html` | Request form (pilot / free mock test). `?need=mock`, `?need=pilot`, `?need=internship` preselect an option |
 | `/about.html` | Company, founder, trainers |
 | `/verify.html` (also `/verify`) | Certificate verification by ID. `?id=...` auto-checks |
-| `/privacy.html` | DPDP privacy notice (fill the `[PLACEHOLDERS]`) |
+| `/privacy.html` | DPDP privacy notice |
 
 ## Settings (`main.js`, top of file)
 - `FORM_API`: Google Apps Script web app. The form sends `{action:"booking", p:{...}}`, the same format the old booking form used, so requests land in the existing "College Bookings" tab. New fields: `source`, `page`.
